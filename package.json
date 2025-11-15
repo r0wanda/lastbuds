@@ -1,0 +1,33 @@
+{
+  "name": "lastbuds",
+  "version": "1.0.0",
+  "description": "Last.fm -> airbuds.fm scrobbler",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "tsc && node --enable-source-maps ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0wanda/airbuds.git"
+  },
+  "author": "Rowan",
+  "license": "GPL-3.0-or-later",
+  "bugs": {
+    "url": "https://github.com/r0wanda/airbuds/issues"
+  },
+  "homepage": "https://github.com/r0wanda/airbuds#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "got": "^14.6.3",
+    "ip": "^2.0.1",
+    "oauth": "^0.10.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/ip": "^1.1.3",
+    "@types/oauth": "^0.9.6"
+  }
+}
